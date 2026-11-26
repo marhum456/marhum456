@@ -145,7 +145,7 @@ transforming data into meaningful insights.
     consistency, and quality of generated assessments.
 -   Develop REST APIs for lesson uploads, quiz generation, submissions,
     and assessment workflows.
--   Develop a Moodle quiz plugin to integrate AI-powered assessment
+-   Develop a Moodle quiz plugins to integrate AI-powered assessment
     functionality with the Moodle LMS.
 
 **Technologies:** Python, FastAPI, MongoDB Atlas, ChromaDB, Groq API,
